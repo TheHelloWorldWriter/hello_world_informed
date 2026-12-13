@@ -21,7 +21,7 @@ In the spirit of a true "Hello World" app, Hello World Informed keeps things sim
 
 ## Getting Started
 
-To run this project locally, you will need the Flutter SDK installed on your machine.  If you don't have it already, follow the instructions on the [official Flutter website](https://docs.flutter.dev/get-started/install).
+To run this project locally, you will need Flutter 3.47 or later installed on your machine. If you don't have it already, follow the instructions on the [official Flutter website](https://docs.flutter.dev/get-started/install). To check your version, run `flutter --version`.
 
 Once you have Flutter installed, follow these steps:
 
