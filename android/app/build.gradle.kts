@@ -51,6 +51,14 @@ android {
             signingConfig = signingConfigs.getByName("release")
         }
     }
+
+    // Compress native libraries in the APK, which roughly halves the download size of APKs
+    // distributed outside of Google Play, at the cost of more space used after install.
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+        }
+    }
 }
 
 kotlin {
