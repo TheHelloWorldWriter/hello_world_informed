@@ -65,3 +65,8 @@ To get started:
 ## License
 
 Hello World Informed is licensed under the [MIT license](LICENSE).
+
+---
+
+Made with ❤️ in Oradea, Romania  
+https://www.thehelloworldwriter.com
