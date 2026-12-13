@@ -1,10 +1,12 @@
 # Hello World Informed
 
-[![Version badge](https://img.shields.io/github/v/tag/TheHelloWorldWriter/hello_world_informed?color=forestgreen&label=version)](https://github.com/TheHelloWorldWriter/hello_world_informed)
+[![Version badge](https://img.shields.io/github/v/tag/TheHelloWorldWriter/hello_world_informed?color=forestgreen&label=version)](https://github.com/TheHelloWorldWriter/hello_world_informed/releases)
+[![Android badge](https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=white)](https://github.com/TheHelloWorldWriter/hello_world_informed/releases)
+[![MIT License badge](https://img.shields.io/github/license/TheHelloWorldWriter/hello_world_informed?color=9c0000)](LICENSE)
 [![GitHub Code Size badge](https://img.shields.io/github/languages/code-size/TheHelloWorldWriter/hello_world_informed)](https://github.com/TheHelloWorldWriter/hello_world_informed)
 [![Style badge](https://img.shields.io/badge/style-flutter__lints-4BC0F5.svg)](https://pub.dev/packages/flutter_lints)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-green)](https://github.com/TheHelloWorldWriter/hello_world_informed/pulls)
+[![Contributions Welcome badge](https://img.shields.io/badge/contributions-welcome-cornflowerblue)](#contributing)
+[![GitHub Downloads badge](https://img.shields.io/github/downloads/TheHelloWorldWriter/hello_world_informed/total)](https://github.com/TheHelloWorldWriter/hello_world_informed/releases)
 
 📱 "I'm a physical device" or "I'm an emulator" - Hello World Informed is a simple Hello World Flutter app that runs on Android. It displays "info bits" (short pieces of device data) in a first-person style. These info bits can be viewed randomly on the home screen, refreshed with a shuffle button, or browsed in a scrollable list. The app uses a clean and simple black and white theme.
 
