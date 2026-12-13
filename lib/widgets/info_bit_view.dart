@@ -1,7 +1,7 @@
 // This file is part of Hello World Informed
-// https://www.aurelitec.com/helloworldinformed/
+// https://www.thehelloworldwriter.com/helloworldinformed/
 //
-// Copyright 2020-2025 Aurelitec. All rights reserved.
+// Copyright 2020-2026 The Hello World Writer
 // Licensed under the MIT license. See LICENSE file in the project root for details.
 
 import 'package:flutter/material.dart';
