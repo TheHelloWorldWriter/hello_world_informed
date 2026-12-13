@@ -4,7 +4,7 @@
 // Copyright 2020-2026 The Hello World Writer
 // Licensed under the MIT license. See LICENSE file in the project root for details.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:url_launcher/url_launcher.dart';
 

@@ -4,7 +4,7 @@
 // Copyright 2020-2026 The Hello World Writer
 // Licensed under the MIT license. See LICENSE file in the project root for details.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:share_plus/share_plus.dart';
 
@@ -71,7 +71,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
       // Share the info bit.
       case _AppBarActions.share:
-        Share.share(_infoBit.toString(), subject: strings.appName);
+        SharePlus.instance.share(ShareParams(text: _infoBit.toString(), subject: strings.appName));
         break;
 
       // Open the app home page in the default browser.
@@ -120,8 +120,6 @@ enum _AppBarActions { list, share, feedback, github, about }
 /// The app bar of the home screen.
 class _AppBar extends StatelessWidget implements PreferredSizeWidget {
   const _AppBar({
-    // ignore: unused_element
-    super.key,
     required this.onAction,
   });
 
@@ -150,11 +148,6 @@ class _AppBar extends StatelessWidget implements PreferredSizeWidget {
               value: _AppBarActions.about,
               child: Text(strings.aboutAppAction),
             ),
-            // TODO: re-add the rate action when the app is published on an app store.
-            // const PopupMenuItem<_AppBarActions>(
-            //   value: _AppBarActions.rate,
-            //   child: Text(strings.rateAction),
-            // ),
             const PopupMenuItem<_AppBarActions>(
               value: _AppBarActions.feedback,
               child: Text(strings.feedbackAction),
